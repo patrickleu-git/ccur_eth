@@ -1,5 +1,5 @@
 # ccur_eth
-### Climate Change Uncertainty and Risk: From Probabilistic Forecasts to Economics of Climate Adaptation
+### Climate Change Uncertainty and Risk: From Probabilistic Forecasts to Economics of Climate Adaptation (Spring 2026)
 
 The first part of the course covers methods to quantify uncertainty in detecting and attributing human influence on climate change and to generate probabilistic climate change projections on global to regional scales. Model evaluation, calibration and structural error are discussed. In the second part, quantification of risks associated with local climate impacts and the economics of different baskets of climate adaptation options are assessed – leading to informed decisions to optimally allocate resources. Such pre-emptive risk management allows evaluating a mix of prevention, preparation, response, recovery, and (financial) risk transfer actions, resulting in an optimal balance of public and private contributions to risk management, aiming at a more resilient society.
 
